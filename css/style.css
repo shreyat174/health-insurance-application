@@ -1,0 +1,369 @@
+/* Colour palette
+   #0B3C49 - dark teal
+   #0E7C7B - teal
+   #17BEBB - aqua
+   #D4F4DD - mint
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F1FAF6;
+    color: #0B3C49;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0B3C49;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #D4F4DD !important;
+}
+
+.demo-note {
+    background-color: #FFF4D6;
+    color: #7A5B00;
+    text-align: center;
+    font-size: 13px;
+    padding: 4px;
+}
+
+/* Heading banner */
+.banner {
+    background-image: linear-gradient(to right, #0B3C49, #0E7C7B, #17BEBB);
+    color: white;
+    padding: 40px 10px 30px;
+}
+
+.banner h1 {
+    font-weight: 600;
+    text-shadow: 2px 2px #0B3C49;
+}
+
+#instructions {
+    display: none;
+    width: 60%;
+    margin: 15px auto 0;
+    background-color: #D4F4DD;
+    color: #0B3C49;
+    text-align: left;
+    padding: 10px 10px 2px;
+    border-radius: 10px;
+}
+
+/* Form cards */
+.form-section {
+    border: none;
+    border-left: 5px solid #17BEBB;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background-color: #0E7C7B;
+    color: white;
+    font-weight: 600;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #17BEBB;
+    box-shadow: 0 0 5px #17BEBB;
+}
+
+.form-control[readonly] {
+    background-color: #EAF6F1;
+}
+
+.star {
+    color: red;
+}
+
+.error,
+.member-error {
+    color: #D62828;
+    display: none;
+}
+
+.info {
+    color: #0E7C7B;
+    display: block;
+}
+
+/* Plan type cards */
+.plan-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.plan-option {
+    flex: 1;
+    min-width: 180px;
+    border: 2px solid #D4F4DD;
+    border-radius: 10px;
+    padding: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.plan-option:hover {
+    border-color: #17BEBB;
+}
+
+.plan-option.selected {
+    background-color: #0E7C7B;
+    border-color: #0E7C7B;
+    color: white;
+}
+
+/* Add-on checkboxes */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills label {
+    background-color: #D4F4DD;
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.skills label:hover {
+    background-color: #17BEBB;
+    color: white;
+}
+
+/* Family members */
+.member-row {
+    background-color: #F5FCF9;
+    border: 1px dashed #17BEBB;
+    border-radius: 8px;
+    padding: 8px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* Medical questions */
+.question {
+    border-bottom: 1px solid #E3F1EC;
+    padding: 10px 0;
+}
+
+.follow-up {
+    margin-top: 8px;
+    max-width: 600px;
+}
+
+.bmi-box {
+    background-color: #D4F4DD;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-weight: 600;
+}
+
+.appointee-box {
+    background-color: #FFF4D6;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.signature {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 22px;
+}
+
+/* Buttons */
+.btn-main {
+    background-color: #0E7C7B;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background-color: #17BEBB;
+    color: white;
+    transform: scale(1.05);
+}
+
+.btn-main:disabled {
+    background-color: #9BB8B3;
+    color: white;
+}
+
+/* Login and sign up box */
+.login-box {
+    max-width: 430px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    border-top: 5px solid #17BEBB;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+    position: relative;
+}
+
+.role-options {
+    display: flex;
+    gap: 10px;
+}
+
+.role-option {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border: 2px solid #D4F4DD;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.role-option.selected {
+    background-color: #0E7C7B;
+    border-color: #0E7C7B;
+    color: white;
+}
+
+/* My application page */
+.msg-box {
+    max-width: 900px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.result-box {
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+.result-head {
+    background-image: linear-gradient(to right, #0B3C49, #0E7C7B);
+    color: white;
+    padding: 20px;
+}
+
+.result-head img {
+    width: 110px;
+    height: 130px;
+    object-fit: cover;
+    border: 3px solid white;
+    border-radius: 8px;
+}
+
+.app-id {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+
+.status {
+    background-color: #FFD166;
+    color: #0B3C49;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 10px;
+}
+
+.details th {
+    width: 35%;
+    color: #0E7C7B;
+}
+
+.members-table th {
+    background-color: #D4F4DD;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #D4F4DD;
+    color: #0B3C49;
+    padding: 4px 12px;
+    margin: 3px;
+    border-radius: 15px;
+    font-size: 14px;
+}
+
+.answer-yes {
+    color: #D62828;
+    font-weight: 600;
+}
+
+.answer-no {
+    color: #2A9D57;
+    font-weight: 600;
+}
+
+.signature-text {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 22px;
+}
+
+/* All applications table */
+.table thead th {
+    background-color: #0E7C7B;
+    color: white;
+}
+
+.thumb {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.more-info {
+    display: none;
+    background-color: #F5FCF9;
+}
+
+.plan-badge {
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    color: white;
+}
+
+.plan-individual {
+    background-color: #17BEBB;
+}
+
+.plan-family {
+    background-color: #0E7C7B;
+}
+
+.plan-senior {
+    background-color: #E07A1F;
+}
+
+/* Footer */
+footer {
+    background-color: #0B3C49;
+    color: #D4F4DD;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    letter-spacing: 1px;
+}
+
+@media print {
+    nav, footer, .no-print, .demo-note {
+        display: none !important;
+    }
+}
